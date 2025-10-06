@@ -1,0 +1,26 @@
+.app-root {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eb86e9 0%, #ed9b9b 100%);
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  transition: background 0.5s;
+}
+main {
+  padding-top: 80px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding:30px;
+}
+.section {
+  margin-bottom: 2rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+.section.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 600px) {
+  main { padding-top: 70px; }
+}

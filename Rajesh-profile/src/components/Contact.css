@@ -1,0 +1,82 @@
+/* Example for Internship.css, repeat for other sections with section-specific class names */
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-section .contact-bg {
+  background: rgba(255,255,255,0.15);
+  border-radius: 18px;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 4px 24px rgba(60,60,120,0.10);
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-section h2 {
+  color: #ffd700;
+  margin-bottom: 40px;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.contact-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-section li {
+  margin-bottom: 10px;
+  padding-left: 0.5rem;
+  border-left: 3px solid #ffd700;
+  background: rgba(255,255,255,0.04);
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+}
+
+.contact-section .contact-details {
+  display: flex;
+  flex-direction:row;
+  
+}
+
+.contact-section .contact-details span {
+  margin-bottom: 10px;
+  color: #333;
+  display: block;
+
+}
+
+.contact-section .contact-details a {
+  color: #1100ff;
+  text-decoration: none;
+  width: 100%;
+  display: inline;
+}
+
+.contact-section .contact-details a:hover {
+  text-decoration: underline;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 700px) {
+  .contact-section {
+    padding: 2rem 0.7rem;
+    font-size: 1.08rem;
+  }
+  .contact-section h2 {
+    font-size: 2rem;
+  }
+  .contact-section li {
+    padding: 1rem 0.7rem;
+    font-size: 1rem;
+  }
+}

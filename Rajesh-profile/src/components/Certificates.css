@@ -1,0 +1,43 @@
+/* Example for Internship.css, repeat for other sections with section-specific class names */
+.certificates-section h2 {
+  color: #ffd700;
+  margin-bottom: 1rem;
+}
+.certificates-section ul {
+  list-style: none;
+  padding: 0;
+}
+.certificates-section li {
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+  border-left: 3px solid #ffd700;
+  background: rgba(255,255,255,0.04);
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+}
+.certificates-section li {
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+  border-left: 3px solid #ffd700;
+  background: rgba(255,255,255,0.04);
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 700px) {
+  .certificates-section {
+    padding: 2rem 0.7rem;
+    font-size: 1.08rem;
+  }
+  .certificates-section h2 {
+    font-size: 2rem;
+  }
+  .certificates-section li {
+    padding: 1rem 0.7rem;
+    font-size: 1rem;
+  }
+}
